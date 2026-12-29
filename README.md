@@ -8,7 +8,7 @@ dados completo, da entrada ao relatório final. Estou em busca da minha primeira
 -->
 
 <!-- Quando a Release dos .exe estiver publicada, descomente:
-**Download dos programas (.exe):** [Releases](https://github.com/SJZL-S2/Portfolio-/releases)
+**Download dos programas (.exe):** [Releases](https://github.com/SJZL-S2/Portifolio-/releases)
 -->
 
 ## O que os projetos mostram
@@ -22,7 +22,7 @@ dados completo, da entrada ao relatório final. Estou em busca da minha primeira
 
 ## Projetos
 
-### [Garimpo: extrator de tabelas de vários formatos](https://github.com/SJZL-S2/Portfolio-/tree/main/garimpo_extrator-de-tabelas_V1.0)
+### [Garimpo: extrator de tabelas de vários formatos](https://github.com/SJZL-S2/Portifolio-/tree/main/garimpo_extrator-de-tabelas_V1.0)
 
 Lê arquivos CSV, PDF e SQLite, extrai as tabelas, faz uma limpeza básica (duplicatas, números e nulos) e entrega
 **uma tabela por arquivo**, em CSV ou Excel, pronta para uma ferramenta de análise. O dado sai cru, sem colunas
@@ -32,7 +32,7 @@ calculadas.
 - Um arquivo com problema não derruba os outros: a falha vai para o relatório técnico
 - **Stack:** Python, pandas, pdfplumber, pypdf, openpyxl
 
-### [Mosaico: consolidador de arquivos multiformato](https://github.com/SJZL-S2/Portfolio-/tree/main/mosaico_consolidador-de-arquivos-V1.0)
+### [Mosaico: consolidador de arquivos multiformato](https://github.com/SJZL-S2/Portifolio-/tree/main/mosaico_consolidador-de-arquivos-V1.0)
 
 Recebe arquivos CSV, Excel, JSON, PDF e SQLite, extrai o conteúdo tabular, trata os dados e consolida tudo em
 **uma única planilha Excel formatada**, com uma aba por tabela. Gera um relatório técnico da execução e, se você
@@ -42,7 +42,7 @@ quiser, avisa por e-mail quando termina.
 - A senha do e-mail nunca vai pela linha de comando: a janela pede com o campo oculto e passa por variável de ambiente
 - **Stack:** Python, pandas, openpyxl, pdfplumber, pypdf, smtplib
 
-### [Vitrine: relatório de vendas com SQLite](https://github.com/SJZL-S2/Portfolio-/tree/main/vitrine_relatorio-de-vendas_V1.0)
+### [Vitrine: relatório de vendas com SQLite](https://github.com/SJZL-S2/Portifolio-/tree/main/vitrine_relatorio-de-vendas_V1.0)
 
 Cria um banco SQLite com três tabelas relacionadas (vendas, vendedores e produtos), junta as tabelas, calcula os
 insights **com SQL** (KPIs, rankings e totais por categoria e por mês) e gera um **relatório em PDF** de 3 páginas
